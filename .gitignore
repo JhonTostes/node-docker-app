@@ -1,0 +1,5 @@
+# Pasta de dependências do Node
+node_modules
+
+# Arquivo gerado pela aplicação
+data.json
